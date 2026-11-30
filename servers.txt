@@ -1,5 +1,5 @@
 # Merged Kingpin server address list (game / connect ports)
-# Last fetch (UTC): 2026-11-29T12:25:50Z
+# Last fetch (UTC): 2026-11-30T12:28:07Z
 # Sources:
 #   - hambloch.com/servers_active.php?gameport=1: 36
 #   - q2udp://master.hambloch.com:27900: 37
