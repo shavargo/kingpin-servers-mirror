@@ -1,5 +1,5 @@
 # Merged Kingpin server address list (game / connect ports)
-# Last fetch (UTC): 2026-12-14T12:32:55Z
+# Last fetch (UTC): 2026-12-15T12:33:20Z
 # Sources:
 #   - hambloch.com/servers_active.php?gameport=1: 36
 #   - q2udp://master.hambloch.com:27900: 37
@@ -7,7 +7,7 @@
 #   - gamespy://master.errorist.eu:28900: 31
 #   - gamespy://master.333networks.com:28900: 31
 #   - gamespy://master.frag-net.com:28900: 31
-#   - cache:servers.txt: 76
+#   - cache:servers.txt: 78
 # Cache-only addresses retained: 41
 #
 # Format: ip:gameport  (UDP status usually on gameport-10; launcher probes both)
